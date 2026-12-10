@@ -1,0 +1,419 @@
+{
+  "import_date": "2026-12-10",
+  "source_description": "Local personal skills collection; paths are relative to its root",
+  "files": [
+    {
+      "source": "antigravity-windows-desktop/references/deployment.md",
+      "destination": "skills/antigravity-windows-desktop/references/deployment.md",
+      "source_sha256": "67a19965f75ec874c3ad75297c2a724c9de848b5035aab504ad33542745c465b",
+      "imported_sha256": "3c11e5e47bc7ffa1d0c2015afd24ac89cc568b615c886ff8d14d564d8000fff0",
+      "modified_for_publication": true
+    },
+    {
+      "source": "antigravity-windows-desktop/references/editor.md",
+      "destination": "skills/antigravity-windows-desktop/references/editor.md",
+      "source_sha256": "37559557e11e6517923604b0b31fede9f8149fbc20f706699cddb984e64eb3e6",
+      "imported_sha256": "9f570dcdb798306eea2a1e23e70a1768f1d9336d24300c387c0d1ab984263f97",
+      "modified_for_publication": true
+    },
+    {
+      "source": "antigravity-windows-desktop/references/setup.md",
+      "destination": "skills/antigravity-windows-desktop/references/setup.md",
+      "source_sha256": "b25bbf20bf6f1527547cbb775cf1abb93ad9fd5ffdc9c275408dae39fa45ed35",
+      "imported_sha256": "212a966f34294ffb1031a3c54ef38e7e72b14d9f6c8956b23559e251ab00edc0",
+      "modified_for_publication": true
+    },
+    {
+      "source": "antigravity-windows-desktop/references/validation.md",
+      "destination": "skills/antigravity-windows-desktop/references/validation.md",
+      "source_sha256": "18944886518fab78a569c8ca7aa4efe075300d650c6706f06b4b8fa853ad863d",
+      "imported_sha256": "18944886518fab78a569c8ca7aa4efe075300d650c6706f06b4b8fa853ad863d",
+      "modified_for_publication": false
+    },
+    {
+      "source": "antigravity-windows-desktop/scripts/desktop.ps1",
+      "destination": "skills/antigravity-windows-desktop/scripts/desktop.ps1",
+      "source_sha256": "56406e6c5c97d442397227a4f5a6e80849a6372da1fe850b87f7d344c5bcfeb7",
+      "imported_sha256": "56406e6c5c97d442397227a4f5a6e80849a6372da1fe850b87f7d344c5bcfeb7",
+      "modified_for_publication": false
+    },
+    {
+      "source": "antigravity-windows-desktop/scripts/input.ps1",
+      "destination": "skills/antigravity-windows-desktop/scripts/input.ps1",
+      "source_sha256": "b091b18926c4305cde6d6bb27ae2941fd4b518e9a2fb4ba087933a3d8cc4d151",
+      "imported_sha256": "0a3c4ad8011a81f3de58548a7b8cd6988c46bbd21ae372708866bdf8b0cf6ed0",
+      "modified_for_publication": true
+    },
+    {
+      "source": "antigravity-windows-desktop/SKILL.md",
+      "destination": "skills/antigravity-windows-desktop/SKILL.md",
+      "source_sha256": "50329452a43db1609e8703b985e02ca5e5059ce7b425d02987a30ad189aca108",
+      "imported_sha256": "2068bf502fd19de8bbec9db5f22adb1124ea3c7ba9d9218af2dbd63c12a1c0ca",
+      "modified_for_publication": true
+    },
+    {
+      "source": "computer-use-windows/agents/openai.yaml",
+      "destination": "skills/computer-use-windows/agents/openai.yaml",
+      "source_sha256": "f4a3bfb6bae16e94399a50427fed17997682a34a204b21c17923c67b819b6d22",
+      "imported_sha256": "f4a3bfb6bae16e94399a50427fed17997682a34a204b21c17923c67b819b6d22",
+      "modified_for_publication": false
+    },
+    {
+      "source": "computer-use-windows/scripts/desktop.ps1",
+      "destination": "skills/computer-use-windows/scripts/desktop.ps1",
+      "source_sha256": "56406e6c5c97d442397227a4f5a6e80849a6372da1fe850b87f7d344c5bcfeb7",
+      "imported_sha256": "56406e6c5c97d442397227a4f5a6e80849a6372da1fe850b87f7d344c5bcfeb7",
+      "modified_for_publication": false
+    },
+    {
+      "source": "computer-use-windows/SKILL.md",
+      "destination": "skills/computer-use-windows/SKILL.md",
+      "source_sha256": "a60edaa9703c85a00b6bdf3526528ee9c5af971204210ad8c75abffe36366a1b",
+      "imported_sha256": "a60edaa9703c85a00b6bdf3526528ee9c5af971204210ad8c75abffe36366a1b",
+      "modified_for_publication": false
+    },
+    {
+      "source": "feishu-cross-enterprise-copy/SKILL.md",
+      "destination": "skills/feishu-cross-enterprise-copy/SKILL.md",
+      "source_sha256": "89334019996b97411c43bd500fcb05287631676dbe04261eebaed72fc116e5ae",
+      "imported_sha256": "89334019996b97411c43bd500fcb05287631676dbe04261eebaed72fc116e5ae",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/.gitignore",
+      "destination": "skills/humanizer-zh/.gitignore",
+      "source_sha256": "60e2fa4bf2647667b82c5351d453847ae233821ff6af15846b19f40a0c1a45d0",
+      "imported_sha256": "60e2fa4bf2647667b82c5351d453847ae233821ff6af15846b19f40a0c1a45d0",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/CHANGELOG.md",
+      "destination": "skills/humanizer-zh/CHANGELOG.md",
+      "source_sha256": "308423bc2ce969a28e0956eb6e99209acf8e74a2ab86eaa0771b5289642cd27b",
+      "imported_sha256": "308423bc2ce969a28e0956eb6e99209acf8e74a2ab86eaa0771b5289642cd27b",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/LICENSE",
+      "destination": "skills/humanizer-zh/LICENSE",
+      "source_sha256": "aa00e74769e1b9d8e7fa7094dbfcca9b129a0ded6dce1cf4da050b99146d2fa7",
+      "imported_sha256": "aa00e74769e1b9d8e7fa7094dbfcca9b129a0ded6dce1cf4da050b99146d2fa7",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/README.md",
+      "destination": "skills/humanizer-zh/README.md",
+      "source_sha256": "c4f42c5f590b2845608c3913754e0339db0783481efb6d5ec90144fb721bd1d4",
+      "imported_sha256": "c4f42c5f590b2845608c3913754e0339db0783481efb6d5ec90144fb721bd1d4",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/SKILL.md",
+      "destination": "skills/humanizer-zh/SKILL.md",
+      "source_sha256": "3d07f930e02de1ec4d00bde2b84154979b068dda436b1d3a29381777c8a0cc74",
+      "imported_sha256": "3d07f930e02de1ec4d00bde2b84154979b068dda436b1d3a29381777c8a0cc74",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/tests/check_structure.py",
+      "destination": "skills/humanizer-zh/tests/check_structure.py",
+      "source_sha256": "82ba1f91aab7a70abf039e79009fb1b77c036aa892925e5e3df5c2550d20230a",
+      "imported_sha256": "82ba1f91aab7a70abf039e79009fb1b77c036aa892925e5e3df5c2550d20230a",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/tests/fixtures/cases.json",
+      "destination": "skills/humanizer-zh/tests/fixtures/cases.json",
+      "source_sha256": "bbd21914d3a8f2d05b5b3ecd571566da7d775ea324a8af4349fd6ce1f42a3769",
+      "imported_sha256": "bbd21914d3a8f2d05b5b3ecd571566da7d775ea324a8af4349fd6ce1f42a3769",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/tests/fixtures/structure.md",
+      "destination": "skills/humanizer-zh/tests/fixtures/structure.md",
+      "source_sha256": "d2d0c2740d28c44b7aac88e81aed8d50dc6ad90cc08f93a5a00c6ada1d6368e2",
+      "imported_sha256": "d2d0c2740d28c44b7aac88e81aed8d50dc6ad90cc08f93a5a00c6ada1d6368e2",
+      "modified_for_publication": false
+    },
+    {
+      "source": "humanizer-zh/humanizer-zh/tests/README.md",
+      "destination": "skills/humanizer-zh/tests/README.md",
+      "source_sha256": "ece3c1f808c4ef2ad8ac7ccb0977138cbc6f842455c725703b5bf780ae3cc36c",
+      "imported_sha256": "ece3c1f808c4ef2ad8ac7ccb0977138cbc6f842455c725703b5bf780ae3cc36c",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/agents/openai.yaml",
+      "destination": "skills/lab-report-zh/agents/openai.yaml",
+      "source_sha256": "b76958482e92c4fa3c46c6d4d11d0464b62b7862bd78e32b090a5f677670cf2a",
+      "imported_sha256": "62c716102f33e2e8a3ed261e0921039a009240038fd8259022c6a1b36fd42073",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/assets/standard-report-preview.png",
+      "destination": "skills/lab-report-zh/assets/standard-report-preview.png",
+      "source_sha256": "b065a3ff253a971da723f4339b9897081a3d2e7cef610c964bfb34b68336b3a3",
+      "imported_sha256": "b065a3ff253a971da723f4339b9897081a3d2e7cef610c964bfb34b68336b3a3",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/assets/standard-report.docx",
+      "destination": "skills/lab-report-zh/assets/standard-report.docx",
+      "source_sha256": "972263d78001134ae56054b5f6f50826952ecfeb154bc3756b3a9ecbaa85afc3",
+      "imported_sha256": "972263d78001134ae56054b5f6f50826952ecfeb154bc3756b3a9ecbaa85afc3",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/assets/typography.json",
+      "destination": "skills/lab-report-zh/assets/typography.json",
+      "source_sha256": "f21ae82b4f26fbc15d2a28a3150a8d9386aa5159df11355d1ffcdd4172a4552c",
+      "imported_sha256": "2217fbeddb8920fe6864750b3f36a9610c7eec3814b8c8071789743290579bcf",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/assets/数学建模国赛标准论文Word模板.doc",
+      "destination": "skills/lab-report-zh/assets/数学建模国赛标准论文Word模板.doc",
+      "source_sha256": "82dc4197c4297cc9f166475dd140720c7de74becc4b2d9c350c7d6adbb389a77",
+      "imported_sha256": "82dc4197c4297cc9f166475dd140720c7de74becc4b2d9c350c7d6adbb389a77",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/examples/report.json",
+      "destination": "skills/lab-report-zh/examples/report.json",
+      "source_sha256": "80489329af5a3bc05466b3b1b22c5907a389a9cc79de140b3a5a8fdc40ef5dbe",
+      "imported_sha256": "809e97ebc75376f54e34748d56a70c443afdc936c1ed0623e6b64698b8eff575",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/examples/workflow.png",
+      "destination": "skills/lab-report-zh/examples/workflow.png",
+      "source_sha256": "5fe71d0451307388f89f00c1a8181957ff6697c2ff5fe9560978cd90a60e1ebf",
+      "imported_sha256": "5fe71d0451307388f89f00c1a8181957ff6697c2ff5fe9560978cd90a60e1ebf",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/references/template-provenance.md",
+      "destination": "skills/lab-report-zh/references/template-provenance.md",
+      "source_sha256": "0049818ea47cea51b1814cbdacfd4c03fb17f2d4cc4f19a8618d419d3c9cb19c",
+      "imported_sha256": "3608cb2b125737383772ff54972af0f95e1aa52b2e1bc01254d44ff8ff65bbba",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/references/制作规范.md",
+      "destination": "skills/lab-report-zh/references/制作规范.md",
+      "source_sha256": "4e212dd5392752e17f5ff27fb7b6982f0b80a6523bddc984e4c7e7ccad9ed85a",
+      "imported_sha256": "2fd98c5a47b79ae20e2b42e65def973f06119e94177951794cc27be9e3f412f6",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/references/自动排版.md",
+      "destination": "skills/lab-report-zh/references/自动排版.md",
+      "source_sha256": "d9ebc3119289bf4ac138eca4b0541f4c0a3da47a163f385548cb8f2549e7c85d",
+      "imported_sha256": "f2685a115fd03f86b5cf2b7a0573fe440f442ef5b0622dddeeed674112b2a8c7",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/requirements.txt",
+      "destination": "skills/lab-report-zh/requirements.txt",
+      "source_sha256": "8381a249a70d8b8efb52ca55c1d9ae7b6752e501b8e9508450e11468ee421518",
+      "imported_sha256": "73fc4ad0736af8d97372a63a0120ac3960b9627583bb90c9cf22b5c1d16118c1",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/scripts/audit_report.py",
+      "destination": "skills/lab-report-zh/scripts/audit_report.py",
+      "source_sha256": "bba7756ac506eef57a79557f9c8dd556956842c2ce58b030180fdda9d39de09c",
+      "imported_sha256": "a48cefc9bf353cb90c8c122bc5df9950042950810004982404e3ef492032b039",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/scripts/build_template.py",
+      "destination": "skills/lab-report-zh/scripts/build_template.py",
+      "source_sha256": "e11812b56a7fbdaf383443e70c506da1839bc8a1360d803912c245e4e33968a1",
+      "imported_sha256": "576d55b0955e84259e365cfee5290222ed72d53f54c296a1797a7c82a786b3d7",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/scripts/export_word.ps1",
+      "destination": "skills/lab-report-zh/scripts/export_word.ps1",
+      "source_sha256": "7d4c99266d0ef091366fb6b57affb163b255a236d6ef25b47fe7dca9474aedae",
+      "imported_sha256": "4eedb6ceffa56cca6ea042605cd9a0ff2b95d6be394c0dfe771abe550c984e95",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/scripts/format_report.py",
+      "destination": "skills/lab-report-zh/scripts/format_report.py",
+      "source_sha256": "4dd41e26f66db3651225da7173fb25cb36d2312feb0e058716b2d6e263281095",
+      "imported_sha256": "422e39e10ec0d3d24141b72fe9d29d43fee2770eadf2d542b27f51f0af849ab1",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/SKILL.md",
+      "destination": "skills/lab-report-zh/SKILL.md",
+      "source_sha256": "5ebc6bdd515c35c87800d8d42d4cdac1a3da04466a2a15e6b6419a5b7b09e8fb",
+      "imported_sha256": "1c6b19fad003ce258c3eb092888cb19208de02a4954ecbdc28ddb1ab0b4efb28",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/lab-report-zh/tests/test_format_report.py",
+      "destination": "skills/lab-report-zh/tests/test_format_report.py",
+      "source_sha256": "6c939c5aa6b37b6525c00a37315e728c6b661f246e229c1effc8429d479bcd7b",
+      "imported_sha256": "31708682725223cc7cdce274bb4cb4d91dfaf4a18f52c7785fffcc9beecdb467",
+      "modified_for_publication": true
+    },
+    {
+      "source": "profile-and-verify/agents/openai.yaml",
+      "destination": "skills/profile-and-verify/agents/openai.yaml",
+      "source_sha256": "4625866cfe034a51c75a4ffc945e8da21b47940ea8c501db662c275b6d9f8763",
+      "imported_sha256": "4625866cfe034a51c75a4ffc945e8da21b47940ea8c501db662c275b6d9f8763",
+      "modified_for_publication": false
+    },
+    {
+      "source": "profile-and-verify/references/acceptance.md",
+      "destination": "skills/profile-and-verify/references/acceptance.md",
+      "source_sha256": "169cf5171223b94e8760284e84f5fa140f3494c3b9714b5afadafc94385e0911",
+      "imported_sha256": "169cf5171223b94e8760284e84f5fa140f3494c3b9714b5afadafc94385e0911",
+      "modified_for_publication": false
+    },
+    {
+      "source": "profile-and-verify/references/collection.md",
+      "destination": "skills/profile-and-verify/references/collection.md",
+      "source_sha256": "a5dff4be4eb7789e3bf1a3ac27403b2bc84b4a43c8aa5206500ace8b5ec47743",
+      "imported_sha256": "a5dff4be4eb7789e3bf1a3ac27403b2bc84b4a43c8aa5206500ace8b5ec47743",
+      "modified_for_publication": false
+    },
+    {
+      "source": "profile-and-verify/SKILL.md",
+      "destination": "skills/profile-and-verify/SKILL.md",
+      "source_sha256": "f400181be1ec6f26198288d4a1242fa4915235bc58fe6a13c22b4254c17154e9",
+      "imported_sha256": "f400181be1ec6f26198288d4a1242fa4915235bc58fe6a13c22b4254c17154e9",
+      "modified_for_publication": false
+    },
+    {
+      "source": "project-practice/references/项目记录模板.md",
+      "destination": "skills/project-practice/references/项目记录模板.md",
+      "source_sha256": "e736f6bd10ec7060ad266c21bdc69403af8cbac3e990a45f7f06c2313579ce6d",
+      "imported_sha256": "13374d2672116b2e9d40ceecd97ffbec6498be45e119a2fbb7ce14813dd5f78b",
+      "modified_for_publication": true
+    },
+    {
+      "source": "project-practice/SKILL.md",
+      "destination": "skills/project-practice/SKILL.md",
+      "source_sha256": "e2af482da33b7efd27643f01f16a64c7a3044ecde88f33374d7ad9503e0c3218",
+      "imported_sha256": "56a877b12cbece290e69752f09d9f5707d31ace91fb418b49021b452f7ea2c7a",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/agents/openai.yaml",
+      "destination": "skills/word-experiment-report/agents/openai.yaml",
+      "source_sha256": "fe67fa96ee176ef6a46c39f62a541371663885fd6a25fc46769e5cfc89988233",
+      "imported_sha256": "a7450fdc96268af5b48d95542959a73add229cdb84d0caa5611a62b31bdaa577",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/guide_for_human.md",
+      "destination": "skills/word-experiment-report/guide_for_human.md",
+      "source_sha256": "fc78eb8c7b01840e2e1a2994e5948ceea6cb43212e3bd6295091a33615807d0b",
+      "imported_sha256": "3e1ac137ade5301d2d63c8a53e662d4525c39d7711cf6a6006f5319cb562a659",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/references/docx-qa.md",
+      "destination": "skills/word-experiment-report/references/docx-qa.md",
+      "source_sha256": "fef24374f0c3c84ed0e239f3f583ce594ab4d7260e0c34bef3987500c87d5f2d",
+      "imported_sha256": "6c0b1025583d6bdfbad28fe5c0c80faf58287b92eb60ce7ba3700cfa805973c7",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/references/evidence-and-assets.md",
+      "destination": "skills/word-experiment-report/references/evidence-and-assets.md",
+      "source_sha256": "830ee0c79f759dc9899a383ecc1096930c0cae05631b38d5e29b0e67187913c3",
+      "imported_sha256": "0b96c21378e280f7029c14b5c1ebebc75817b88b6cd183ee05968fa3cbd3ff65",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/references/project-layout.md",
+      "destination": "skills/word-experiment-report/references/project-layout.md",
+      "source_sha256": "2c0400d73289d4bc599a1705e081be24e507eafcc644b4b6d852f5624cde35a7",
+      "imported_sha256": "7b79f09d8de4a619a9714210ce18dc9d8233df57ab756903311eeb335180cebf",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/references/report-structure.md",
+      "destination": "skills/word-experiment-report/references/report-structure.md",
+      "source_sha256": "0bbc0842cbf9aa2e20f1e48f473f48f00273b5a97c93ef5b20652c5b5b80fa04",
+      "imported_sha256": "32dcb6e2f89ce46af9b7d1962cc0596c07a6b7f75bec8fd3a0e14ef87e8519eb",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/scripts/new_report_workspace.ps1",
+      "destination": "skills/word-experiment-report/scripts/new_report_workspace.ps1",
+      "source_sha256": "d5549895f5c9cc20dd7543a42a007e0553a7f6b43b9779d0f0a966a888fda666",
+      "imported_sha256": "2318e4b947f3b18695a40d519e1fc59036e1fbad9b06e97d9da3797e66303d62",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/SKILL.md",
+      "destination": "skills/word-experiment-report/SKILL.md",
+      "source_sha256": "66f32c56e74178d9e0b6f67f8b937b9f557c0f333e7b097effc925a0f34ccf4f",
+      "imported_sha256": "9efc07d9e588b084cc05aa1ce46fec89bf49ec2d45ce2de83dbd883ed360c4c2",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/workspace-template/code/.gitkeep",
+      "destination": "skills/word-experiment-report/workspace-template/code/.gitkeep",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "imported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/workspace-template/input/.gitkeep",
+      "destination": "skills/word-experiment-report/workspace-template/input/.gitkeep",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "imported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/workspace-template/output/.gitkeep",
+      "destination": "skills/word-experiment-report/workspace-template/output/.gitkeep",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "imported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/workspace-template/qa/.gitkeep",
+      "destination": "skills/word-experiment-report/workspace-template/qa/.gitkeep",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "imported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/workspace-template/README.md",
+      "destination": "skills/word-experiment-report/workspace-template/README.md",
+      "source_sha256": "0f3ff50a98b15819994a6999c322cf1ab1fbe82d030ee2954581cb61cba556cb",
+      "imported_sha256": "1dbad34a6742f0ca7a7512a7c3e4dd2b2696cdd2f88d5b5804645d2e025a3302",
+      "modified_for_publication": true
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/workspace-template/references/数学建模国赛标准论文Word模板.doc",
+      "destination": "skills/word-experiment-report/workspace-template/references/数学建模国赛标准论文Word模板.doc",
+      "source_sha256": "82dc4197c4297cc9f166475dd140720c7de74becc4b2d9c350c7d6adbb389a77",
+      "imported_sha256": "82dc4197c4297cc9f166475dd140720c7de74becc4b2d9c350c7d6adbb389a77",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/workspace-template/screenshots/.gitkeep",
+      "destination": "skills/word-experiment-report/workspace-template/screenshots/.gitkeep",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "imported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_publication": false
+    },
+    {
+      "source": "AwesomeReport/word-experiment-report/workspace-template/working/.gitkeep",
+      "destination": "skills/word-experiment-report/workspace-template/working/.gitkeep",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "imported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified_for_publication": false
+    }
+  ]
+}

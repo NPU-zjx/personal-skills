@@ -1,0 +1,4 @@
+interface:
+  display_name: "Profiler 接入与验收"
+  short_description: "为训练推理接入性能与内存采集，验证覆盖并输出有原始证据的验收报告"
+  default_prompt: "请使用 $profile-and-verify 为指定代码接入 profiler，在授权范围内验证采集并解析结果，交付带证据和未覆盖项的 Markdown 验收报告。"

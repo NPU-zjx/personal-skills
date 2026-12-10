@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "name": "antigravity-windows-desktop",
+      "path": "skills/antigravity-windows-desktop/SKILL.md",
+      "description": "操作 Windows 本机已打开、已登录的 Edge、Chrome 和桌面软件时使用。通过桌面 MCP 或获准的本机 PowerShell 读取 UI、截图和输入，适合内置隔离浏览器无法接触的本机页面。"
+    },
+    {
+      "name": "computer-use-windows",
+      "path": "skills/computer-use-windows/SKILL.md",
+      "description": "在 Windows 上读取应用界面、截图、点击控件和填写表单。用户要求操作本机软件或已登录浏览器时使用；优先使用现有电脑或浏览器工具，在允许本地执行时可用 PowerShell UI Automation。"
+    },
+    {
+      "name": "feishu-cross-enterprise-copy",
+      "path": "skills/feishu-cross-enterprise-copy/SKILL.md",
+      "description": "将已打开的飞书文档复制到另一个已登录的企业账号，在目标账号新建同名文档、核对内容，并按要求切回原账号时使用。"
+    },
+    {
+      "name": "humanizer-zh",
+      "path": "skills/humanizer-zh/SKILL.md",
+      "description": "编辑中文文章、评论和文档中的空话、重复及模板化表达，让文字更自然，同时保留事实、确定程度和作者声音。适用于润色已有文本，不用于判断作者身份或保证通过 AI 检测器。"
+    },
+    {
+      "name": "lab-report-zh",
+      "path": "skills/lab-report-zh/SKILL.md",
+      "description": "根据当前任务要求、模板和真实材料编写、修改及排版中文实验或技术实践报告，并检查Word/PDF与按需交付的附件。适用于报告制作和审校，不预设学科、章节结构、身份信息或项目目录。"
+    },
+    {
+      "name": "profile-and-verify",
+      "path": "skills/profile-and-verify/SKILL.md",
+      "description": "为训练或推理代码接入性能与内存 profiler，验证真实采集覆盖，解析时间线、分配释放和调用栈，交付可追溯的验收报告。适用于 PyTorch、CUDA、Nsight Systems 及多进程 CPU/GPU 工作负载；也可验收已有 profiling 产物。"
+    },
+    {
+      "name": "project-practice",
+      "path": "skills/project-practice/SKILL.md",
+      "description": "根据任务书和已有材料推进编程项目或技术实践，完成需求梳理、分阶段实现、验证与证据整理，并为报告提供交接材料。适用于开始或继续项目、指导实验操作及截图取证；仅润色报告时使用相应报告技能。"
+    },
+    {
+      "name": "word-experiment-report",
+      "path": "skills/word-experiment-report/SKILL.md",
+      "description": "Create, revise, and package reusable Word experiment reports from a guide, template, SQL/code, screenshots, and result evidence. Use when a report must be delivered as editable DOCX plus PDF with a complete reproducible project folder."
+    }
+  ]
+}
