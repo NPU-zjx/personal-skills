@@ -14,6 +14,7 @@
 | [humanizer-zh](skills/humanizer-zh/SKILL.md) | 润色中文，保留事实、语气和确定程度 | 文本或可读取的文档 |
 | [project-practice](skills/project-practice/SKILL.md) | 按任务书完成项目、验证和证据交接 | 对应项目工具链 |
 | [profile-and-verify](skills/profile-and-verify/SKILL.md) | 接入 profiler，验收性能、显存与内存证据 | 对应训练或推理环境，已授权的实验范围 |
+| [technical-report-zh](skills/technical-report-zh/SKILL.md) | 把实验与优化结果写成结论先行、数字可追溯的中文技术报告，并核对链接、图号和数字 | 实验记录；核对脚本需要 Python 3.9+ |
 | [lab-report-zh](skills/lab-report-zh/SKILL.md) | 中文实验报告、Word 模板与排版检查 | Python；Word/PDF 导出依赖见技能说明 |
 | [word-experiment-report](skills/word-experiment-report/SKILL.md) | 建立报告工作区，组织源码、截图与 Word 交付 | PowerShell；报告工具依赖见技能说明 |
 

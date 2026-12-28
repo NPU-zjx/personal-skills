@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文技术报告"
+  short_description: "把实验和优化结果写成结论先行、数字可追溯、图表可比较的技术报告"
+  default_prompt: "请使用 $technical-report-zh，根据指定的实验记录写一份中文技术报告，先给结论，写明每个数字的口径，并核对原始记录和链接。"

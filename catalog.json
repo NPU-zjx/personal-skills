@@ -37,6 +37,11 @@
       "description": "根据任务书和已有材料推进编程项目或技术实践，完成需求梳理、分阶段实现、验证与证据整理，并为报告提供交接材料。适用于开始或继续项目、指导实验操作及截图取证；仅润色报告时使用相应报告技能。"
     },
     {
+      "name": "technical-report-zh",
+      "path": "skills/technical-report-zh/SKILL.md",
+      "description": "把实验数据、性能或显存优化、方案对比写成让人看得懂、信得过的中文技术报告，结论先行，数字带口径，图表能直接比较，并逐项对回原始记录。用户要写、重写、补充、更新或审阅技术报告，要把图和数据整理进报告、照某份报告的风格再写一份，或者反映报告看不懂、图不直观、数字对不上时使用。课程报告和 Word 排版用 lab-report-zh，采集 profiler 用 profile-and-verify，只润色文字用 humanizer-zh。"
+    },
+    {
       "name": "word-experiment-report",
       "path": "skills/word-experiment-report/SKILL.md",
       "description": "Create, revise, and package reusable Word experiment reports from a guide, template, SQL/code, screenshots, and result evidence. Use when a report must be delivered as editable DOCX plus PDF with a complete reproducible project folder."
